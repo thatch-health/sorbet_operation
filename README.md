@@ -1,8 +1,8 @@
 # sorbet_operation
 
-[![Build Status](https://github.com/thatch-health/sorbet_operation/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/thatch-health/sorbet_operation/actions?query=branch%3Amain)
+[![Build Status](https://github.com/thatch-oss/sorbet_operation/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/thatch-oss/sorbet_operation/actions?query=branch%3Amain)
 [![Gem Version ](https://img.shields.io/gem/v/sorbet_operation.svg?style=flat)](https://rubygems.org/gems/sorbet_operation)
-[![YARD Docs](https://img.shields.io/badge/yard-docs-blue?logo=readthedocs)](https://thatch-health.github.io/sorbet_operation/)
+[![YARD Docs](https://img.shields.io/badge/yard-docs-blue?logo=readthedocs)](https://thatch-oss.github.io/sorbet_operation/)
 
 sorbet_operation is a minimal operation framework that leverages Sorbet's type system to ensure that operations are well-typed and that their inputs and outputs are well-defined.
 
@@ -104,7 +104,7 @@ To install this gem onto your local machine, run `bin/rake install`. To release 
 
 ## Contributing
 
-Bug reports and pull requests are welcome on GitHub at https://github.com/thatch-health/sorbet_operation.
+Bug reports and pull requests are welcome on GitHub at https://github.com/thatch-oss/sorbet_operation.
 
 ## License
 
