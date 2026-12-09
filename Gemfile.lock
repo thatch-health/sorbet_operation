@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    sorbet_operation (0.1.5)
+    sorbet_operation (0.1.6)
       sorbet-runtime (>= 0.6)
 
 GEM
@@ -231,7 +231,7 @@ CHECKSUMS
   sorbet-static (0.6.13739-universal-darwin) sha256=598b4a551c4fa50babd8a437987dade4b0b1b4b19917f4202fd659f05d200efe
   sorbet-static (0.6.13739-x86_64-linux) sha256=2b80cdd7125e526cfeea8fd3628a7a2202aa824837d8863b42a19ce4863747ab
   sorbet-static-and-runtime (0.6.13739) sha256=7b09c59d4ca1b8efc0d175434d00432a75c21b679b7aa932bdde5ac5769435d5
-  sorbet_operation (0.1.5)
+  sorbet_operation (0.1.6)
   spoom (1.8.12) sha256=089606b042dbe84185361e3e31c7902099877d5f47bb62e972efc43029f62cd5
   tapioca (0.20.0) sha256=b375ed7bf51d2c86c09543eafedd0de85513634187c0f7a062615af8bb9347a0
   thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
